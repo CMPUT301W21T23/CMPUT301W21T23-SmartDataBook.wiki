@@ -17,22 +17,22 @@
 - [US 02.03.01](https://github.com/CMPUT301W21T23/CMPUT301W21T23-SmartDataBook/issues/24)
 
 # QR Codes
-- [US 03.01.01]()
-- [US 03.02.01]()
-- [US 03.03.01]()
+- [US 03.01.01](https://github.com/CMPUT301W21T23/CMPUT301W21T23-SmartDataBook/issues/18)
+- [US 03.02.01](https://github.com/CMPUT301W21T23/CMPUT301W21T23-SmartDataBook/issues/27)
+- [US 03.03.01](https://github.com/CMPUT301W21T23/CMPUT301W21T23-SmartDataBook/issues/29)
 
 # User Profile
-- [US 04.01.01]()
-- [US 04.02.01]()
-- [US 04.03.01]()
+- [US 04.01.01](https://github.com/CMPUT301W21T23/CMPUT301W21T23-SmartDataBook/issues/19)
+- [US 04.02.01](https://github.com/CMPUT301W21T23/CMPUT301W21T23-SmartDataBook/issues/20)
+- [US 04.03.01](https://github.com/CMPUT301W21T23/CMPUT301W21T23-SmartDataBook/issues/22)
 
 # Searching
-- [US 05.01.01]()
-- [US 05.02.01]()
+- [US 05.01.01](https://github.com/CMPUT301W21T23/CMPUT301W21T23-SmartDataBook/issues/25)
+- [US 05.02.01](https://github.com/CMPUT301W21T23/CMPUT301W21T23-SmartDataBook/issues/26)
 
 # Location
-- [US 06.01.01]()
-- [US 06.02.01]()
-- [US 06.03.01]()
-- [US 06.04.01]()
+- [US 06.01.01](https://github.com/CMPUT301W21T23/CMPUT301W21T23-SmartDataBook/issues/28)
+- [US 06.02.01](https://github.com/CMPUT301W21T23/CMPUT301W21T23-SmartDataBook/issues/30)
+- [US 06.03.01](https://github.com/CMPUT301W21T23/CMPUT301W21T23-SmartDataBook/issues/31)
+- [US 06.04.01](https://github.com/CMPUT301W21T23/CMPUT301W21T23-SmartDataBook/issues/32)
 
