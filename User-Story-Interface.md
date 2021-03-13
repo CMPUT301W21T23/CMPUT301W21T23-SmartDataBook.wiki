@@ -1,7 +1,7 @@
 ## User needs expressed in the form of partial user stories are shown below.
 
 # Experiment
-- [US 01.01.01]()
+- [US 01.01.01](https://github.com/CMPUT301W21T23/CMPUT301W21T23-SmartDataBook/issues/8)
 - [US 01.02.01]()
 - [US 01.03.01]()
 - [US 01.04.01]()
