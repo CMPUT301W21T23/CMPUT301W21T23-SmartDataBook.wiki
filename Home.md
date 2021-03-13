@@ -16,4 +16,4 @@
 - [UML Diagram](https://github.com/CMPUT301W21T23/CMPUT301W21T23-SmartDataBook/wiki/UML-Diagram) <br/>
 - [Work Distribution](https://github.com/CMPUT301W21T23/CMPUT301W21T23-SmartDataBook/wiki/Project-Part-2-Work-Distribution) <br/>
 - [User Stories](https://github.com/CMPUT301W21T23/CMPUT301W21T23-SmartDataBook/wiki/User-Stories) <br/>
-
+- [TA Feedback](https://github.com/CMPUT301W21T23/CMPUT301W21T23-SmartDataBook/wiki/TA-Feedback-Part-2)
