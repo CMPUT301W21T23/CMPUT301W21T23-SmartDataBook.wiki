@@ -11,7 +11,7 @@ junhyeon <br/>
 bosco2 <br/>
 kksoni <br/>
 
-## Project Part 2:
+## Project Part 2 Deliverables:
 
 [User Interface Mockups](https://github.com/CMPUT301W21T23/CMPUT301W21T23-SmartDataBook/tree/main/ProjectPreparation/StoryBoard) <br/>
 [Scrum Board](https://github.com/CMPUT301W21T23/CMPUT301W21T23-SmartDataBook/projects/1) <br/>
