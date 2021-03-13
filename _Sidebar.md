@@ -1,1 +1,1 @@
-[Team Wiki](https://github.com/CMPUT301W21T23/CMPUT301W21T23-SmartDataBook/wiki/Team-Wiki)
+Home
