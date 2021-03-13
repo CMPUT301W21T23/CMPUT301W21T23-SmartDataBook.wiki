@@ -17,11 +17,5 @@ kksoni <br/>
 [Scrum Board](https://github.com/CMPUT301W21T23/CMPUT301W21T23-SmartDataBook/projects/1) <br/>
 [Product Back Log (Issues)](https://github.com/bosco4/CMPUT301W21T23-SmartDataBook/issues) <br/>
 [UML Diagram](https://github.com/CMPUT301W21T23/CMPUT301W21T23-SmartDataBook/blob/main/ProjectPreparation/UMLDiagram/UML.pdf) </br>
-[Work Distribution]
-## Work Distribution:
-
-Bosco - Github and Firebase material <br/>
-Krutik and Natnail - xml Files and User login screen (profile) <br/>
-Afaq - Experiment Details <br/>
-Jayden and Alex - Location and Comments <br/>
+[Work Distribution](https://github.com/CMPUT301W21T23/CMPUT301W21T23-SmartDataBook/wiki/Project-Part-2-Work-Distribution)
 
