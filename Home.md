@@ -17,7 +17,7 @@ kksoni <br/>
 [Scrum Board](https://github.com/CMPUT301W21T23/CMPUT301W21T23-SmartDataBook/projects/1) <br/>
 [Product Back Log (Issues)](https://github.com/bosco4/CMPUT301W21T23-SmartDataBook/issues) <br/>
 [UML Diagram](https://github.com/CMPUT301W21T23/CMPUT301W21T23-SmartDataBook/blob/main/ProjectPreparation/UMLDiagram/UML.pdf) </br>
-
+[Work Distribution]
 ## Work Distribution:
 
 Bosco - Github and Firebase material <br/>
