@@ -1,4 +1,4 @@
-Project Part 2:
+# Project Part 2:
 ![Add Trial By Input](https://github.com/CMPUT301W21T23/CMPUT301W21T23-SmartDataBook/blob/main/ProjectPreparation/StoryBoard/Add_Trial_By_Input.png)
 ![Add Trial By Scanner](https://github.com/CMPUT301W21T23/CMPUT301W21T23-SmartDataBook/blob/main/ProjectPreparation/StoryBoard/Add_Trial_By_Scanner.png)
 ![Editing Profile](https://github.com/CMPUT301W21T23/CMPUT301W21T23-SmartDataBook/blob/main/ProjectPreparation/StoryBoard/Editting_Profile.png)
