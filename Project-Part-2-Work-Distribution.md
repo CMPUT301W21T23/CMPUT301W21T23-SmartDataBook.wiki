@@ -1,8 +1,8 @@
-# Bosco 
+###### Bosco 
 - Github and Firebase material <br/>
-# Krutik and Natnail 
+###### Krutik and Natnail 
 - xml Files and User login screen (profile) <br/>
-# Afaq 
+###### Afaq 
 - Experiment Details <br/>
-# Jayden and Alex 
+###### Jayden and Alex 
 - Location and Comments <br/>
