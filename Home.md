@@ -4,18 +4,18 @@
 
 ## Team Members:
 
-nabi1 <br/>
-natnail <br/>
-amak <br/>
-junhyeon <br/>
-bosco2 <br/>
-kksoni <br/>
+- nabi1 <br/>
+- natnail <br/>
+- amak <br/>
+- junhyeon <br/>
+- bosco2 <br/>
+- kksoni <br/>
 
 ## Project Part 2 Deliverables:
 
-[User Interface Mockups](https://github.com/CMPUT301W21T23/CMPUT301W21T23-SmartDataBook/tree/main/ProjectPreparation/StoryBoard) <br/>
-[Product Back Log (Issues)](https://github.com/CMPUT301W21T23/CMPUT301W21T23-SmartDataBook/projects/1) <br/>
-[UML Diagram](https://github.com/CMPUT301W21T23/CMPUT301W21T23-SmartDataBook/blob/main/ProjectPreparation/UMLDiagram/UML.pdf) <br/>
-[Work Distribution](https://github.com/CMPUT301W21T23/CMPUT301W21T23-SmartDataBook/wiki/Project-Part-2-Work-Distribution) <br/>
-[User Stories]() <br/>
+- [User Interface Mockups](https://github.com/CMPUT301W21T23/CMPUT301W21T23-SmartDataBook/tree/main/ProjectPreparation/StoryBoard) <br/>
+- [Product Back Log (Issues)](https://github.com/CMPUT301W21T23/CMPUT301W21T23-SmartDataBook/projects/1) <br/>
+- [UML Diagram](https://github.com/CMPUT301W21T23/CMPUT301W21T23-SmartDataBook/blob/main/ProjectPreparation/UMLDiagram/UML.pdf) <br/>
+- [Work Distribution](https://github.com/CMPUT301W21T23/CMPUT301W21T23-SmartDataBook/wiki/Project-Part-2-Work-Distribution) <br/>
+- [User Stories]() <br/>
 
