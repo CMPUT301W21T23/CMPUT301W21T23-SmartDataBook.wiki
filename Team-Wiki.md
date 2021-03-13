@@ -16,3 +16,12 @@ kksoni <br/>
 [Product Back Log (Issues)](https://github.com/bosco4/CMPUT301W21T23-SmartDataBook/issues) <br/>
 [UML Diagram](https://github.com/CMPUT301W21T23/CMPUT301W21T23-SmartDataBook/blob/main/ProjectPreparation/UMLDiagram/UML.pdf) </br>
 ![UMLDiagram](https://github.com/bosco4/CMPUT301W21T23-SmartDataBook/blob/main/ProjectPreparation/UMLDiagram/UML_Prep.png)
+
+## Work Distribution:
+
+Bosco - Github and Firebase material </br>
+Krutik and Natnail - xml Files and User login screen (profile) </br>
+Afaq - Experiment Details </br>
+Jayden and Alex - Location and Comments </br>
+
+
