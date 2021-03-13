@@ -1,7 +1,5 @@
 # Welcome to the CMPUT301W21T23-SmartDataBook wiki!
 
-# CMPUT301W21T23-SmartDataBook
-
 ## Team Members:
 
 - nabi1 <br/>
