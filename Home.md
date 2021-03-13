@@ -13,7 +13,7 @@
 
 ## Project Part 2 Deliverables:
 
-- [User Interface Mockups](https://github.com/CMPUT301W21T23/CMPUT301W21T23-SmartDataBook/wiki/User-Story-Interface) <br/>
+- [User Interface Mockups](https://github.com/CMPUT301W21T23/CMPUT301W21T23-SmartDataBook/wiki/User-Interface-Mockups) <br/>
 - [Product Back Log (Issues)](https://github.com/CMPUT301W21T23/CMPUT301W21T23-SmartDataBook/projects/1) <br/>
 - [UML Diagram](https://github.com/CMPUT301W21T23/CMPUT301W21T23-SmartDataBook/wiki/UML-Diagram) <br/>
 - [Work Distribution](https://github.com/CMPUT301W21T23/CMPUT301W21T23-SmartDataBook/wiki/Project-Part-2-Work-Distribution) <br/>
