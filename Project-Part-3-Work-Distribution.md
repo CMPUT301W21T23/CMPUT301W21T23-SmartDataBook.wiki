@@ -1,1 +1,1 @@
-![Work Distribution](https://docs.google.com/document/d/12ZbRadsGxAE4HJW1AgKwEs8GNXJa-z1CFckn461O39U/edit?usp=sharing)
+[Work Distribution](https://docs.google.com/document/d/12ZbRadsGxAE4HJW1AgKwEs8GNXJa-z1CFckn461O39U/edit?usp=sharing)
