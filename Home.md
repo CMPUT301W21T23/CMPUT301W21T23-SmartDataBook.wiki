@@ -20,12 +20,12 @@
 
 ## Project Part 3 Deliverables:
 
-- [User Interface Mockups](https://github.com/CMPUT301W21T23/CMPUT301W21T23-SmartDataBook/wiki/User-Interface-Mockups) <br/>
-- [Product Back Log (Scrum Board)](https://github.com/CMPUT301W21T23/CMPUT301W21T23-SmartDataBook/projects/1) <br/>
-- [UML Diagram](https://github.com/CMPUT301W21T23/CMPUT301W21T23-SmartDataBook/tree/main/ProjectPreparation/UML%20Diagram%20Part%203) <br/>
+- [User Interface Mockups Part 3](https://github.com/CMPUT301W21T23/CMPUT301W21T23-SmartDataBook/wiki/User-Interface-Mockups) <br/>
+- [Product Back Log (Scrum Board) Part 3](https://github.com/CMPUT301W21T23/CMPUT301W21T23-SmartDataBook/projects/1) <br/>
+- [UML Diagram Part 3](https://github.com/CMPUT301W21T23/CMPUT301W21T23-SmartDataBook/tree/main/ProjectPreparation/UML%20Diagram%20Part%203) <br/>
 - [Project Part 3 Work Distribution](https://docs.google.com/document/d/12ZbRadsGxAE4HJW1AgKwEs8GNXJa-z1CFckn461O39U/edit?usp=sharing) <br/>
 - [Sprint Review](https://docs.google.com/document/d/10ironRvXPcrkiJ9CKTG6JQ7ru_a62o8zw62OUHLkSeU/edit?usp=sharing) <br/>
-- [User Stories](https://github.com/CMPUT301W21T23/CMPUT301W21T23-SmartDataBook/tree/main/ProjectPreparation/Storyboards%20Part%203) <br/>
+- [User Stories Part 3](https://github.com/CMPUT301W21T23/CMPUT301W21T23-SmartDataBook/tree/main/ProjectPreparation/Storyboards%20Part%203) <br/>
 
 
 
