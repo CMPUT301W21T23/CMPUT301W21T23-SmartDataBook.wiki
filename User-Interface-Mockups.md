@@ -36,3 +36,5 @@
 - [US 06.03.01](https://github.com/CMPUT301W21T23/CMPUT301W21T23-SmartDataBook/issues/31)
 - [US 06.04.01](https://github.com/CMPUT301W21T23/CMPUT301W21T23-SmartDataBook/issues/32)
 
+#Interface
+- [Mock Ups](https://docs.google.com/document/d/1EMI-c3nKC3Y6quBcNt1qSB-pLooCq2F7g5z5u3dfRmA/edit?usp=sharing)
