@@ -29,6 +29,16 @@
 - [Code Base of Prototype](https://github.com/CMPUT301W21T23/CMPUT301W21T23-SmartDataBook/tree/main/src/CMPUT301W21T23SmartDataBook/app/src/main/java/com/example/cmput301w21t23_smartdatabook) <br/>
 - [JavaDocs](https://cmput301w21t23.github.io/CMPUT301W21T23-SmartDataBook/)
 
+## Project Part 4 Deliverables:
+
+- [User Interface Mockups Part 4](https://github.com/CMPUT301W21T23/CMPUT301W21T23-SmartDataBook/wiki/User-Interface-Mockups) <br/>
+- [Product Back Log (Scrum Board) Part 4](https://github.com/CMPUT301W21T23/CMPUT301W21T23-SmartDataBook/projects/1) <br/>
+- [UML Diagram Part 4](https://github.com/CMPUT301W21T23/CMPUT301W21T23-SmartDataBook/blob/main/ProjectPreparation/UML%20Diagram%20Part%204/UML%20Diagram.pdf) <br/>
+- [Project Part 4 Work Distribution](https://docs.google.com/document/d/1nzapbM0IwBOgbkLLRuCytJXxB_d6b_0JyIZq6JvbYT4/edit?usp=sharing) <br/>
+- [Sprint Review](https://docs.google.com/document/d/1LryjjHlBkiqmmB1S3s-ctzIZjlUX7k5WZVyjOP6QEvc/edit?usp=sharing) <br/>
+- [User Stories Part 4](https://github.com/CMPUT301W21T23/CMPUT301W21T23-SmartDataBook/tree/main/ProjectPreparation/Storyboards%20part%204) <br/>
+- [Code Base](https://github.com/CMPUT301W21T23/CMPUT301W21T23-SmartDataBook/tree/main/src/CMPUT301W21T23SmartDataBook/app/src/main/java/com/example/cmput301w21t23_smartdatabook) <br/>
+- [JavaDocs] 
 
 
 
