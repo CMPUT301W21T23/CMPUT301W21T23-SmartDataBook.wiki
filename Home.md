@@ -27,7 +27,7 @@
 - [Sprint Review](https://docs.google.com/document/d/10ironRvXPcrkiJ9CKTG6JQ7ru_a62o8zw62OUHLkSeU/edit?usp=sharing) <br/>
 - [User Stories Part 3](https://github.com/CMPUT301W21T23/CMPUT301W21T23-SmartDataBook/tree/main/ProjectPreparation/Storyboards%20Part%203) <br/>
 - [Code Base of Prototype](https://github.com/CMPUT301W21T23/CMPUT301W21T23-SmartDataBook/tree/main/src/CMPUT301W21T23SmartDataBook/app/src/main/java/com/example/cmput301w21t23_smartdatabook) <br/>
-- [JavaDocs (updated)](https://cmput301w21t23.github.io/CMPUT301W21T23-SmartDataBook/)
+- [JavaDocs](https://github.com/CMPUT301W21T23/CMPUT301W21T23-SmartDataBook/tree/gh-pages-part3)
 
 ## Project Part 4 Deliverables:
 
